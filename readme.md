@@ -114,6 +114,7 @@ Thin books which you can get through in a few days.
 - [DOM Enlightenment](https://domenlightenment.com/) - A whole book about how to access and manipulate the DOM without a library.
 - [You Might Not Need jQuery](http://youmightnotneedjquery.com) - Get plain JavaScript code snippets (and see their jQuery equivalents).
 - [Traversing the DOM with JavaScript](https://zellwk.com/blog/dom-traversals/) - A tutorial featuring native methods to traverse the DOM.
+- [The IntersectionObserver API](https://html5advent.com/guides/intersection-observer-api) - Lazy-loading and scroll effects without scroll listeners.
 
 ## Node.js
 
